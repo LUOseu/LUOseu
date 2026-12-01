@@ -25,4 +25,3 @@
 ## Projects
 
 - [VelaDraft](https://github.com/LUOseu/VelaDraft) · Train and benchmark multimodal draft models using shared target features. [Benchmarks ↗](https://github.com/LUOseu/VelaDraft/blob/main/BENCHMARKS.md)
-- [eagle3-tree-sparse-flashattn](https://github.com/LUOseu/eagle3-tree-sparse-flashattn) · A PyTorch and Triton attention kernel for a dense shared prefix and sparse token trees.
