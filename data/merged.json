@@ -1,0 +1,57 @@
+[
+  {
+    "repo": "open-compass/AgentCompass",
+    "id": 563,
+    "merged": "2026-12-28"
+  },
+  {
+    "repo": "OpenMOSS/MOSS-VL",
+    "id": 29,
+    "merged": "2026-12-28"
+  },
+  {
+    "repo": "lightseekorg/TorchSpec",
+    "id": 260,
+    "merged": "2026-12-27"
+  },
+  {
+    "repo": "sgl-project/sglang-omni",
+    "id": 5243,
+    "merged": "2026-12-18"
+  },
+  {
+    "repo": "sgl-project/SpecForge",
+    "id": 1224,
+    "merged": "2026-12-11"
+  },
+  {
+    "repo": "sgl-project/sglang-omni",
+    "id": 4879,
+    "merged": "2026-12-06"
+  },
+  {
+    "repo": "sgl-project/sglang-omni",
+    "id": 4505,
+    "merged": "2026-11-29"
+  },
+  {
+    "repo": "NVIDIA-NeMo/Automodel",
+    "id": 4917,
+    "merged": "2026-11-25"
+  },
+  {
+    "repo": "NVIDIA-NeMo/Automodel",
+    "id": 4895,
+    "merged": "2026-11-24"
+  },
+  {
+    "repo": "NVIDIA-NeMo/Automodel",
+    "id": 4870,
+    "merged": "2026-11-24"
+  },
+  {
+    "repo": "sgl-project/SpecForge",
+    "id": 1223,
+    "merged": "2026-11-24"
+  }
+]
