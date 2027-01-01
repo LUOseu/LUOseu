@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="654" viewBox="0 0 540 654" role="img" aria-labelledby="title description">
 <title id="title">Yihan Luo · LUOseu on GitHub</title>
-<desc id="description">ASCII portrait. 11 merged upstream pull requests in 6 public repositories as of 2026-12-31. Speculative decoding · Multimodal inference. WeChat 18786645571.</desc>
+<desc id="description">ASCII portrait. 11 merged upstream pull requests in 6 public repositories as of 2027-01-01. Speculative decoding · Multimodal inference. WeChat 18786645571.</desc>
 <style>
 svg {font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
 @media (prefers-reduced-motion:no-preference) {
@@ -30,7 +30,7 @@ svg {font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
 <text x="134.356" y="641" font-size="13" text-anchor="start" fill="#1a7f37" font-weight="400" >seu</text>
 <text x="157.873" y="641" font-size="13" text-anchor="start" fill="#59636e" font-weight="400" >:~$</text>
 <rect x="187.39" y="630" width="7.4" height="14" rx="1" fill="#0969da" class="cursor"/>
-<text x="524" y="641" font-size="13" text-anchor="end" fill="#59636e" font-weight="400" >2026-12-31  │  UTC</text>
+<text x="524" y="641" font-size="13" text-anchor="end" fill="#59636e" font-weight="400" >2027-01-01  │  UTC</text>
 </g>
 <g font-family="Liberation Mono, Consolas, Menlo, monospace" font-size="2.7614" fill="#101825" font-weight="700" xml:space="preserve">
 <text x="82.94" y="66.49"><tspan fill-opacity="0.5">0</tspan><tspan fill-opacity="0.6">G88</tspan><tspan fill-opacity="0.5">0</tspan><tspan fill-opacity="0.4">C</tspan><tspan fill-opacity="0.9">###M</tspan></text>
@@ -132,130 +132,130 @@ svg {font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
 <path d="M420.84 355.4L502.32 355.4" stroke="#b3bfca" stroke-width="1.8" stroke-linecap="round" stroke-dasharray=".1 7.3"/>
 <path d="M270 345L270 359" stroke="#d0d7de" stroke-width="1" />
 <text x="20" y="395" font-size="15.5" text-anchor="start" fill="#953800" font-weight="400" >Daily (6 wk)</text>
-<g><title>2026-11-20 · 0 merged</title>
+<g><title>2026-11-21 · 0 merged</title>
 <rect x="151" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
-<g><title>2026-11-21 · 0 merged</title>
+<g><title>2026-11-22 · 0 merged</title>
 <rect x="159.81" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
-<g><title>2026-11-22 · 0 merged</title>
+<g><title>2026-11-23 · 0 merged</title>
 <rect x="168.619" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
-<g><title>2026-11-23 · 0 merged</title>
-<rect x="177.429" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
-</g>
 <g><title>2026-11-24 · 3 merged</title>
-<rect x="186.238" y="377" width="6.20952" height="21" rx="1.15" fill="#0969da" />
+<rect x="177.429" y="377" width="6.20952" height="21" rx="1.15" fill="#0969da" />
 </g>
 <g><title>2026-11-25 · 1 merged</title>
-<rect x="195.048" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
+<rect x="186.238" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
 </g>
 <g><title>2026-11-26 · 0 merged</title>
-<rect x="203.857" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="195.048" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-11-27 · 0 merged</title>
-<rect x="212.667" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="203.857" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-11-28 · 0 merged</title>
-<rect x="221.476" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="212.667" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-11-29 · 1 merged</title>
-<rect x="230.286" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
+<rect x="221.476" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
 </g>
 <g><title>2026-11-30 · 0 merged</title>
-<rect x="239.095" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="230.286" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-01 · 0 merged</title>
-<rect x="247.905" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="239.095" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-02 · 0 merged</title>
-<rect x="256.714" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="247.905" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-03 · 0 merged</title>
-<rect x="265.524" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="256.714" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-04 · 0 merged</title>
-<rect x="274.333" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="265.524" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-05 · 0 merged</title>
-<rect x="283.143" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="274.333" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-06 · 1 merged</title>
-<rect x="291.952" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
+<rect x="283.143" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
 </g>
 <g><title>2026-12-07 · 0 merged</title>
-<rect x="300.762" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="291.952" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-08 · 0 merged</title>
-<rect x="309.571" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="300.762" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-09 · 0 merged</title>
-<rect x="318.381" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="309.571" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-10 · 0 merged</title>
-<rect x="327.19" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="318.381" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-11 · 1 merged</title>
-<rect x="336" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
+<rect x="327.19" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
 </g>
 <g><title>2026-12-12 · 0 merged</title>
-<rect x="344.81" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="336" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-13 · 0 merged</title>
-<rect x="353.619" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="344.81" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-14 · 0 merged</title>
-<rect x="362.429" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="353.619" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-15 · 0 merged</title>
-<rect x="371.238" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="362.429" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-16 · 0 merged</title>
-<rect x="380.048" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="371.238" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-17 · 0 merged</title>
-<rect x="388.857" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="380.048" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-18 · 1 merged</title>
-<rect x="397.667" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
+<rect x="388.857" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
 </g>
 <g><title>2026-12-19 · 0 merged</title>
-<rect x="406.476" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="397.667" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-20 · 0 merged</title>
-<rect x="415.286" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="406.476" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-21 · 0 merged</title>
-<rect x="424.095" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="415.286" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-22 · 0 merged</title>
-<rect x="432.905" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="424.095" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-23 · 0 merged</title>
-<rect x="441.714" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="432.905" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-24 · 0 merged</title>
-<rect x="450.524" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="441.714" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-25 · 0 merged</title>
-<rect x="459.333" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="450.524" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-26 · 0 merged</title>
-<rect x="468.143" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="459.333" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-27 · 1 merged</title>
-<rect x="476.952" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
+<rect x="468.143" y="391" width="6.20952" height="7" rx="1.15" fill="#1a7f37" />
 </g>
 <g><title>2026-12-28 · 2 merged</title>
-<rect x="485.762" y="384" width="6.20952" height="14" rx="1.15" fill="#0969da" />
+<rect x="476.952" y="384" width="6.20952" height="14" rx="1.15" fill="#0969da" />
 </g>
 <g><title>2026-12-29 · 0 merged</title>
-<rect x="494.571" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="485.762" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-30 · 0 merged</title>
-<rect x="503.381" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+<rect x="494.571" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <g><title>2026-12-31 · 0 merged</title>
+<rect x="503.381" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
+</g>
+<g><title>2027-01-01 · 0 merged</title>
 <rect x="512.19" y="395.7" width="6.20952" height="2.3" rx="1.15" fill="#d0d7de" />
 </g>
 <text x="20" y="426" font-size="15.5" text-anchor="start" fill="#953800" font-weight="400" >By repo</text>
